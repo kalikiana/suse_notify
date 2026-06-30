@@ -2,6 +2,8 @@
 
 This uses the AMQP message bus (as described in https://github.com/openSUSE/suse_msg) on rabbit.opensuse.org to generate push notifications via ntfy.sh.
 
+SUSE is running an instance of this daemon. Feel free to send PRs for your custom notification needs.
+
 ## Dependencies
 
 - python3-pika
